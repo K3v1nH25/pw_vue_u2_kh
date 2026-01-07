@@ -7,6 +7,7 @@ const consumirAPI = async () => {
 
 }
 
+//funcion fachada
 export async function consumirAPIFacade(){
     return await consumirAPI();
 }
