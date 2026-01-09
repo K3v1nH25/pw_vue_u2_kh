@@ -17,6 +17,15 @@ export default {
       return `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/dream-world/${this.pokemonId}.svg`;
     },
   },
+   /* Desmontaje de un componente*/
+  
+  beforeUnmount() {
+    console.log("beforeUnmount: justo antes de que el componente sea destruido");
+  },
+
+  unmounted(){
+    console.log("unmounted: el componente fue destruido y removido del DOM");
+  },
 };
 </script>
  
